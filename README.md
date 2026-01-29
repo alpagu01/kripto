@@ -1,0 +1,2 @@
+# kripto
+altcoinler tükendiler
